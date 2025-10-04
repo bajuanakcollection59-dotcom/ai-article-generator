@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Artikel Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>📝 AI Artikel Generator</h1>
+    <form method="POST">
+        <input type="text" name="topic" placeholder="Masukkan topik artikel" required>
+        <select name="style">
+            <option value="SEO padat">SEO padat</option>
+            <option value="Santai">Santai</option>
+            <option value="Formal">Formal</option>
+            <option value="Gaya dangdut">Gaya dangdut</option>
+        </select>
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if article %}
+    <h2>Hasil Artikel:</h2>
+    <textarea rows="20" cols="80">{{ article }}</textarea>
+    {% endif %}
+</body>
+</html>
